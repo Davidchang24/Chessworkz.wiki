@@ -1,1 +1,1 @@
-Welcome to the S3-DB wiki!
+Welcome to the ChessWorkz wiki!
