@@ -1,4 +1,4 @@
-This file contains the Architectural and Technical choices for the Chessworkz project.
+#This file contains the Architectural and Technical choices for the Chessworkz project.
 
 It includes the following topics:
 
