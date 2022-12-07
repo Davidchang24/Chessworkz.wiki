@@ -32,7 +32,8 @@ For my project I have automated the tests with the help of Github actions. I've 
 
 **Automated tests:**
 <img width="1273" alt="Screenshot 2022-11-21 at 12 55 58" src="https://user-images.githubusercontent.com/57895305/203046521-1a2f473d-25b2-4cb0-86bc-43fa5d870df7.png">
-
+Example of an integration test in one of my services
+![img_7.png](img_7.png)
 **Static code analysis:**
 <img width="1618" alt="Screenshot 2022-11-21 at 12 56 20" src="https://user-images.githubusercontent.com/57895305/203046649-f254d70b-d80e-4963-9067-da327eb3fd52.png">
 
@@ -64,6 +65,14 @@ For my project I have implemented a CI/CD pipeline with GitHub CI, Docker and He
 I have 2 main branches that I work in. Dev branch, that holds the latest version that I worked on and Main branch, the latest stable version that should be live. 
 
 The workflow that I had in mind goes like this: 
+1. In my repository there is a project. In this project I have planned out the backlog with requirements.
+![img_4.png](img_4.png)
+![img_5.png](img_5.png)
+
+Each userstory has acceptance criteria that is explained in detail.
+![img_6.png](img_6.png)
+
+Workflow of CI/CD
 1. **Push to dev branch**.
 
 2. Java-pipeline with maven (runs tests and builds the project). 
