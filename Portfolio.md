@@ -28,7 +28,7 @@ You use software tooling and methodology that continuously monitors and improve 
 **Clarification:**
 
 Tooling and methodology: Carry out, monitor and report on unit integration, regression and system tests, with attention for security and performance aspects, as well as applying static code analysis and code reviews.
-For my project I have automated the tests with the help of CI/CD. I've also implemented static code analysis with Sonarcloud.
+For my project I have automated the tests with the help of Github actions. I've also implemented static code analysis with Sonarcloud.
 
 **Automated tests:**
 <img width="1273" alt="Screenshot 2022-11-21 at 12 55 58" src="https://user-images.githubusercontent.com/57895305/203046521-1a2f473d-25b2-4cb0-86bc-43fa5d870df7.png">
