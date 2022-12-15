@@ -46,8 +46,7 @@ You choose and implement the most suitable agile software development method for
 
 **Choose:** You are aware of the most popular agile methods and their underlying agile principles. Your choice of a method is motivated and based on well-defined selection criteria and context analyses.
 
-For my project I've chosen to work with scrum.
-For my research on Agile please take a look at: https://docs.google.com/document/d/181k6UuPZvZHejN7a3OOjGnuR6QwEX-0F3L9M_SmxGec/edit?usp=share_link
+During the group project we've been working in an agile way. 
 
 ## 4. CI/CD
 **Learning outcome:**
