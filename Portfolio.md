@@ -51,7 +51,8 @@ We worked in sprints of 3 weeks, during these sprints we work on user-stories th
 ![img_8.png](img_8.png)
 
 These **user-stories** are given **story points** (grade for difficulty judged by all group members). We use these story points to track our work speed (how many points can we clear in a sprint?).
-![](../../../../../var/folders/0h/35bz5p292j37js8tkrcfp09m0000gn/T/TemporaryItems/NSIRD_screencaptureui_zQYsWl/Screenshot 2022-12-15 at 14.25.47.png)
+<img width="957" alt="Screenshot 2022-12-15 at 14 39 30" src="https://user-images.githubusercontent.com/57895305/207873325-ae3a60cd-1d15-46a0-8225-bb409da528a3.png">
+
 
 ![image](https://user-images.githubusercontent.com/57895305/207856603-84902e73-8c48-465a-90e8-7bfce2d45008.png)
 
@@ -60,7 +61,7 @@ It's a continues cycle that keeps repeating until we finish all the user-stories
 
 The method we used during the retrospectives is that each of our team members try to notate 3 things we did great at and also 3 points where we could improve on. We try to make action points and focus on these the next sprint. 
 
-Example: ![](../../../../../var/folders/0h/35bz5p292j37js8tkrcfp09m0000gn/T/TemporaryItems/NSIRD_screencaptureui_Pk0e2k/Screenshot 2022-12-15 at 14.18.01.png)
+Example: <img width="974" alt="Screenshot 2022-12-15 at 14 40 26" src="https://user-images.githubusercontent.com/57895305/207873539-01bf3482-cc71-4205-b13c-f7696a53b7c8.png">
 
 
 Reflection:
