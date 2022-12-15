@@ -46,7 +46,11 @@ You choose and implement the most suitable agile software development method for
 
 **Choose:** You are aware of the most popular agile methods and their underlying agile principles. Your choice of a method is motivated and based on well-defined selection criteria and context analyses.
 
-During the group project we've been working in an agile way. 
+During the group project we've been working in an agile way. As a group we've chosen to use Scrum. This is what we're most familiar with and the PO's also seemed to have experience with.
+We worked in sprints of 3 weeks, during these sprints we work on user-stories that we've prioritised with the PO's. 
+![img_8.png](img_8.png)
+
+These **user-stories** are given **story points** (grade for difficulty judged by all group members). 
 
 ## 4. CI/CD
 **Learning outcome:**
