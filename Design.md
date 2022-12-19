@@ -8,4 +8,5 @@ The application is built of 3 different tiers, the front-end is made with react,
 ## C3-Level
 For the C3 model we dive to a lower level, where we can logically describe the functionality of the application. We can group some of the functionality together when they have the same responsibility. For example, the requirements of having an account and to be able to log in can be grouped as the account component.
 
-![](C:/Users/david/Downloads/C3 Model.png)
+![C3 Model (1)](https://user-images.githubusercontent.com/57895305/208393720-fdf20403-267b-42d9-b979-2d9ca5f418cf.png)
+
