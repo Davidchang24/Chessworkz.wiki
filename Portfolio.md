@@ -66,6 +66,18 @@ Example: <img width="974" alt="Screenshot 2022-12-15 at 14 40 26" src="https://u
 
 Reflection: 
 
+I felt that as a group we were proficient in the technical part of the project, this includes coding, designing, etc.
+But organising wasn't our strongest attribute. This caused some slight inconveniences when we tried to reflect on a sprint. 
+
+Some felt that the productivity was differing quite a lot in the group. 
+This I think, was mainly because of the lesser attention to detail that was put into Scrum method such as the stand-ups, refinement and the creation of tickets.
+The great results we had during our spring deliveries overshadowed this problem for quite some time. 
+
+Only until we truly became critical in our way of working (after sprint 3 retrospective) that we achieved a new level of productivity.
+This showed me how important it is to have well-prepared and useful stand-ups/ planning-board and ofcourse applying the feedback during retrospectives. I noticed that we weren't as often asking the questions
+'What can I do now?', 'What are you doing right now?' and 'How far along are you with the part that you were busy with?'.
+
+I've learned a lot during this project about why Agile working is and why it's used. I've experienced managing it as a scrum master myself and felt the improvement that it can provide when used the correct way in practice.
 
 ## 4. CI/CD
 **Learning outcome:**
@@ -128,11 +140,42 @@ You analyse (non-functional) requirements, elaborate (architectural) designs and
 
 **Multiple types of test techniques:** You apply user acceptance testing and stakeholder feedback to validate the quality of the requirements. You evaluate the quality of the design (e.g., by testing or prototyping) taking into account the formulated quality properties like security and performance.
 
-The requirements are formulated in user-stories since I'm working in an agile (scrum) way. For the full list of user-stories please take a look at:
-https://github.com/Davidchang24/Chessworkz/issues?q=is%3Aopen+is%3Aissue+label%3A%22user+story%22
+At the start of the semester we got a list of milestones for the project that was available from our PO's. 
+The project can be described as a web application that helps restaurants automate and manage ordering food.
 
-For the design I've used the c4 Model it helped my contexualize my data needs. For more information please look at: 
-https://github.com/Davidchang24/Chessworkz/wiki/Design
+Out of those milestones we made a list of requirements, since we're working in an agile way. 
+
+![img_9.png](img_9.png)
+
+As you can see, all the user-stories have been given story-point. 
+In the first sprint we were using T-Shirt sizes to categorize our priorities of user-stories.
+We got feedback from the PO's and teacher that it would become too restricting. 
+
+For example: What happens when more user-stories become larger and the biggest size you have is XL? Do you keep downscaling the others? Or are you going to use XXL, XXXL?
+
+Our answer wasn't that clear. We came to the conclusion that the use of story-points was necessary. 
+
+
+They've also been assigned with Acceptance criteria:
+![img_10.png](img_10.png)
+
+Acceptance criteria help us define what should be done for a user-story in specific, but also controls the quality that is delivered.
+
+But the most important quality control happens at the sprint delivery with our PO's. 
+In each delivery we show what we've accomplished until then and what was promised. 
+Technical decisions that have been made are explained in detail to the PO's, so that they can have their input and approval of our choices.
+
+Example of how a delivery would look in the form of a presentation: 
+
+![img_11.png](img_11.png)
+
+![img_12.png](img_12.png)
+
+![img_13.png](img_13.png)
+
+Example of feedback that has been notated:
+![img_14.png](img_14.png)
+
 
 ## 7. Business processes
    **Learning outcome:**
