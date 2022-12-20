@@ -56,7 +56,7 @@ These **user-stories** are given **story points** (grade for difficulty judged b
 
 ![image](https://user-images.githubusercontent.com/57895305/207856603-84902e73-8c48-465a-90e8-7bfce2d45008.png)
 
-The idea is that we work on these user-stories in each sprint, test and deploy it and then review it with our PO's.
+The idea is that we work on these user-stories in each sprint, test (acceptance criteria) and deploy it and then review it with our PO's.
 It's a continues cycle that keeps repeating until we finish all the user-stories. After each sprint we try to refine  our user-stories and do retrospectives with the team. This way we try to improve each time we start a new sprint.
 
 The method we used during the retrospectives is that each of our team members try to notate 3 things we did great at and also 3 points where we could improve on. We try to make action points and focus on these the next sprint. 
@@ -64,7 +64,7 @@ The method we used during the retrospectives is that each of our team members tr
 Example: <img width="974" alt="Screenshot 2022-12-15 at 14 40 26" src="https://user-images.githubusercontent.com/57895305/207873539-01bf3482-cc71-4205-b13c-f7696a53b7c8.png">
 
 
-Reflection:
+Reflection: 
 
 
 ## 4. CI/CD
