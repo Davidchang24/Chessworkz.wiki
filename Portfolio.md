@@ -35,8 +35,7 @@ For my project I have automated the tests with the help of Github actions. I've 
 Example of an integration test in one of my services
 ![img_7.png](img_7.png)
 **Static code analysis:**
-<img width="1618" alt="Screenshot 2022-11-21 at 12 56 20" src="https://user-images.githubusercontent.com/57895305/203046649-f254d70b-d80e-4963-9067-da327eb3fd52.png">
-
+![](../../../../var/folders/0h/35bz5p292j37js8tkrcfp09m0000gn/T/TemporaryItems/NSIRD_screencaptureui_numfc0/Screenshot 2022-12-22 at 13.25.51.png)
 ## 3. Agile Method
 **Learning outcome**
 
@@ -74,7 +73,7 @@ This I think, was mainly because of the lesser attention to detail that was put 
 The great results we had during our spring deliveries overshadowed this problem for quite some time. 
 
 Only until we truly became critical in our way of working (after sprint 3 retrospective) that we achieved a new level of productivity.
-This showed me how important it is to have well-prepared and useful stand-ups/ planning-board and ofcourse applying the feedback during retrospectives. I noticed that we weren't as often asking the questions
+This showed me how important it is to have well-prepared and useful stand-ups/ planning-board and of course applying the feedback during retrospectives. I noticed that we weren't as often asking the questions
 'What can I do now?', 'What are you doing right now?' and 'How far along are you with the part that you were busy with?'.
 
 I've learned a lot during this project about why Agile working is and why it's used. I've experienced managing it as a scrum master myself and felt the improvement that it can provide when used the correct way in practice.
@@ -174,7 +173,18 @@ Example of how a delivery would look in the form of a presentation:
 ![img_13.png](img_13.png)
 
 Example of feedback that has been notated:
+
 ![img_14.png](img_14.png)
+
+Reflection:
+I felt that as a group we performed quite well on the topic of requirements and design. The PO's delivered the 'milestones' that they had in mind quickly and clearly. 
+This made our job quite a bit easier. We got the initial list of requirements down in the first week and validated them with the PO's during our delivery. They gave us some tips such as 
+acceptance criteria and splitting up bigger user-stories into smaller ones.
+
+Also, at every sprint delivery we explain our choices made, for example the use of certain technologies, design of the website, etc. to the PO's and asked for their opinion.
+Their feedback was mostly positive as I've experienced it, this shows again that our group was quite strong in the technical part of the project. They mostly had minor tips about the design of the website. 
+
+
 
 
 ## 7. Business processes
