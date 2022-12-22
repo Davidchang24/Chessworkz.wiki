@@ -184,7 +184,8 @@ acceptance criteria and splitting up bigger user-stories into smaller ones.
 Also, at every sprint delivery we explain our choices made, for example the use of certain technologies, design of the website, etc. to the PO's and asked for their opinion.
 Their feedback was mostly positive as I've experienced it, this shows again that our group was quite strong in the technical part of the project. They mostly had minor tips about the design of the website. 
 
-
+Before the project I had worked with scrum on multiple occasions, I already had some idea's about requirements and design. 
+What I've learned during this project are the fine details needed to write requirements well, such as story-points, Acceptance criteria and refinement.
 
 
 ## 7. Business processes
