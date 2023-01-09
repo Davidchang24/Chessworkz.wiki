@@ -1,4 +1,4 @@
-## What is integration testing and how do you apply them to a microservice architecture?
+## What is integration testing and how can they apply to a microservice architecture?
 
 Integration testing is a type of software testing that aims to verify the interaction and communication between
 different components or systems in a software application. In the context of microservices, integration testing is
@@ -9,7 +9,7 @@ system functions as expected.
 
 (Integration testing occurs after unit tests and before system tests.)
 
-## Why would you do integration testing?
+## Why do integration testing? - Library (Literature study) 
 
 There are several reasons why defects may still occur even after testing individual modules. For example:
 
@@ -19,7 +19,7 @@ There are several reasons why defects may still occur even after testing individ
 3. Poor exception handling may also lead to defects during integration. Therefore, integration testing becomes necessary
    to verify that the software modules work in unity and to identify and resolve any issues.
 
-## What types of integration testing are there?
+## What types of integration testing are there? Library (Literature study)
 
 There are several strategies for integration testing, each with its own advantages and limitations. Below is a list of
 some of these strategies, along with how they are executed and their potential benefits and drawbacks:
@@ -119,13 +119,13 @@ implement.
 
 ![img_3.png](img_3.png)
 
-## Why would you do integration testing on microservices?
+## Why run integration testing on microservices? - Field
 
 One of the key benefits of microservices is the ability to independently deploy and scale each service, which makes
 integration testing an essential part of the development process. By thoroughly testing the integration between
 microservices, developers can identify and resolve any issues before deploying the services to production.
 
-## How to approach integration testing in the context of microservices?
+## How to approach integration testing in the context of microservices? 
 
 There are several approaches to integration testing microservices, including:
 
@@ -133,7 +133,7 @@ There are several approaches to integration testing microservices, including:
    that these contracts are met. For example, a contract could specify the format of request and response payloads
    between two microservices.
 2. API testing: This involves testing the API (Application Programming Interface) of each microservice to ensure that it
-   can receive and respond to requests correctly. This can be done using tools like Postman or SoapUI.
+   can receive and respond to requests correctly.
 3. End-to-end testing: This involves testing the entire system from start to finish, including all microservices and
    their interactions. This can be done using tools like Selenium or Cypress.
 4. Load testing: This involves testing the system's performance and stability under high loads or traffic. This can be
