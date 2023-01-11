@@ -1,4 +1,4 @@
-## Why use integration testing on a microservice?
+## Why use integration tests on a microservice architecture?
 
 Integration testing is a type of software testing that aims to verify the interaction and communication between
 different components or systems in a software application. In the context of microservices, integration testing is
