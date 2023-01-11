@@ -33,7 +33,7 @@ For my project I have automated the tests with the help of Github actions. I've 
 **Automated tests:**
 <img width="1273" alt="Screenshot 2022-11-21 at 12 55 58" src="https://user-images.githubusercontent.com/57895305/203046521-1a2f473d-25b2-4cb0-86bc-43fa5d870df7.png">
 Example of an integration test in one of my services
-![img_7.png](img_7.png)
+![img_7.png](Images/img_7.png)
 **Static code analysis:**
 ![](../../../../var/folders/0h/35bz5p292j37js8tkrcfp09m0000gn/T/TemporaryItems/NSIRD_screencaptureui_numfc0/Screenshot 2022-12-22 at 13.25.51.png)
 ## 3. Agile Method
@@ -47,7 +47,7 @@ You choose and implement the most suitable agile software development method for
 
 During the group project we've been working in an agile way. As a group we've chosen to use Scrum. This is what we're most familiar with and the PO's also seemed to have experience with.
 We worked in sprints of 3 weeks, during these sprints we work on user-stories that we've prioritised with the PO's. 
-![img_8.png](img_8.png)
+![img_8.png](Images/img_8.png)
 
 These **user-stories** are given **story points** (grade for difficulty judged by all group members). We use these story points to track our work speed (how many points can we clear in a sprint?).
 <img width="957" alt="Screenshot 2022-12-15 at 14 39 30" src="https://user-images.githubusercontent.com/57895305/207873325-ae3a60cd-1d15-46a0-8225-bb409da528a3.png">
@@ -95,11 +95,11 @@ I have 2 main branches that I work in. Dev branch, that holds the latest version
 
 The workflow that I had in mind goes like this: 
 1. In my repository there is a project. In this project I have planned out the backlog with requirements.
-![img_4.png](img_4.png)
-![img_5.png](img_5.png)
+![img_4.png](Images/img_4.png)
+![img_5.png](Images/img_5.png)
 
 Each userstory has acceptance criteria that is explained in detail.
-![img_6.png](img_6.png)
+![img_6.png](Images/img_6.png)
 
 Workflow of CI/CD
 1. **Push to dev branch**.
@@ -144,7 +144,7 @@ The project can be described as a web application that helps restaurants automat
 
 Out of those milestones we made a list of requirements, since we're working in an agile way. 
 
-![img_9.png](img_9.png)
+![img_9.png](Images/img_9.png)
 
 As you can see, all the user-stories have been given story-point. 
 In the first sprint we were using T-Shirt sizes to categorize our priorities of user-stories.
@@ -156,7 +156,7 @@ Our answer wasn't that clear. We came to the conclusion that the use of story-po
 
 
 They've also been assigned with Acceptance criteria:
-![img_10.png](img_10.png)
+![img_10.png](Images/img_10.png)
 
 Acceptance criteria help us define what should be done for a user-story in specific, but also controls the quality that is delivered.
 
@@ -166,15 +166,15 @@ Technical decisions that have been made are explained in detail to the PO's, so 
 
 Example of how a delivery would look in the form of a presentation: 
 
-![img_11.png](img_11.png)
+![img_11.png](Images/img_11.png)
 
-![img_12.png](img_12.png)
+![img_12.png](Images/img_12.png)
 
-![img_13.png](img_13.png)
+![img_13.png](Images/img_13.png)
 
 Example of feedback that has been notated:
 
-![img_14.png](img_14.png)
+![img_14.png](Images/img_14.png)
 
 Reflection:
 I felt that as a group we performed quite well on the topic of requirements and design. The PO's delivered the 'milestones' that they had in mind quickly and clearly. 

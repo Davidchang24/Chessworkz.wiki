@@ -5,11 +5,12 @@ different components or systems in a software application. In the context of mic
 crucial to ensure that each microservice works correctly with other microservices in the system and that the overall
 system functions as expected.
 
-![img.png](img.png)
+![img.png](Images/img.png)
 
 (Integration testing occurs after unit tests and before system tests.)
 
-## Why do integration testing? - Library (Literature study) 
+## Why use integration testing?
+#### Library strategy of Dot-Framework
 
 There are several reasons why defects may still occur even after testing individual modules. For example:
 
@@ -19,7 +20,8 @@ There are several reasons why defects may still occur even after testing individ
 3. Poor exception handling may also lead to defects during integration. Therefore, integration testing becomes necessary
    to verify that the software modules work in unity and to identify and resolve any issues.
 
-## What types of integration testing are there? Library (Literature study)
+## What types of integration testing are there? 
+#### Library strategy of Dot-Framework
 
 There are several strategies for integration testing, each with its own advantages and limitations. Below is a list of
 some of these strategies, along with how they are executed and their potential benefits and drawbacks:
@@ -75,7 +77,7 @@ tested. This approach allows for a more targeted and incremental testing process
 system has many levels of modules.
 
 Example:
-![img_1.png](img_1.png)
+![img_1.png](Images/img_1.png)
 
 Advantages:
 
@@ -95,7 +97,7 @@ tested and integrated in order to check the software functionality. Stubs are us
 ready.
 
 Example:
-![img_2.png](img_2.png)
+![img_2.png](Images/img_2.png)
 
 Advantages:
 
@@ -117,16 +119,17 @@ combines elements of both top-down and bottom-up approaches, it is sometimes ref
 This method allows for a more efficient and targeted testing process, but may require more resources and effort to
 implement.
 
-![img_3.png](img_3.png)
+![img_3.png](Images/img_3.png)
 
-## Why run integration testing on microservices? - Field
+## Why run integration testing on microservices? 
+#### Field strategy of Dot-Framework
 
 One of the key benefits of microservices is the ability to independently deploy and scale each service, which makes
 integration testing an essential part of the development process. By thoroughly testing the integration between
 microservices, developers can identify and resolve any issues before deploying the services to production.
 
 ## How to approach integration testing in the context of microservices? 
-
+#### Library strategy of Dot-Framework
 There are several approaches to integration testing microservices, including:
 
 1. Contract testing: This involves defining a set of expectations or "contracts" between microservices and verifying
@@ -154,6 +157,22 @@ microservices:
 
 4. Monitor and log test results: It is important to monitor and log the results of integration tests to identify any
    issues and track progress.
+
+## How can I apply integration testing on my own project?
+#### Lab strategy of Dot-Framework
+
+My project uses a microservice design. To ensure that these services do what they are intended to do I will use integration
+testing on them. The approach of testing that I'm going to use is API Testing, this mean I will test the services on receiving and responding correctly to requests.
+In addition to these approaches I will consider using the best practices as mentioned in the sub-question "How to approach integration testing in the context of microservices?".
+
+![](Images/img_15.png)
+Example of integration testing in the Chessworkz service.
+
+
+
+
+
+## Conclusion
 
 In conclusion, integration testing is a crucial part of developing and maintaining a microservices system. By using
 automated testing tools, testing early and often, using mock data, and monitoring and logging test results, developers
