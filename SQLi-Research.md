@@ -82,9 +82,10 @@ Preventing SQL injection attacks is important to ensure the integrity and availa
 8. Train developers: train developers in secure coding practices can help them to avoid common mistakes that lead to SQL injection vulnerabilities, and ensure the development of secure code from the beginning.
 
 ## Conclusion
+A successful SQL injection attack can result in unauthorized access to sensitive data, such as passwords, credit card details, or personal user information. Many high-profile data breaches in recent years have been the result of SQL injection attacks, leading to reputational damage and regulatory fines. In some cases, an attacker can obtain a persistent backdoor into an organization's systems, leading to a long-term compromise that can go unnoticed for an extended period.
+
 In conclusion, SQL injection attacks are a serious threat to the integrity and availability of data within a database, as well as unauthorized access. Organizations should take proactive steps to prevent SQL injection attacks by implementing robust security measures and regularly assessing and updating their systems to ensure the security of their systems and user's data.
 
-A successful SQL injection attack can result in unauthorized access to sensitive data, such as passwords, credit card details, or personal user information. Many high-profile data breaches in recent years have been the result of SQL injection attacks, leading to reputational damage and regulatory fines. In some cases, an attacker can obtain a persistent backdoor into an organization's systems, leading to a long-term compromise that can go unnoticed for an extended period.
 ### Sources
 
 https://portswigger.net/web-security/sql-injection (SQL injection and examples)
