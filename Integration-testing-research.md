@@ -121,7 +121,7 @@ implement.
 
 ![img_3.png](Images/img_3.png)
 
-## Why run integration testing on microservices? 
+## What are the benefits of using integration tests on microservices? 
 #### Field strategy of Dot-Framework
 
 One of the key benefits of microservices is the ability to independently deploy and scale each service, which makes
