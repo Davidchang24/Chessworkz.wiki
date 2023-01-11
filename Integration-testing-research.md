@@ -158,7 +158,7 @@ microservices:
 4. Monitor and log test results: It is important to monitor and log the results of integration tests to identify any
    issues and track progress.
 
-## How can I apply integration testing on my own project?
+## How can I apply integration testing on my own project with a microservice architecture?
 #### Lab strategy of Dot-Framework
 
 My project uses a microservice design. To ensure that these services do what they are intended to do I will use integration
