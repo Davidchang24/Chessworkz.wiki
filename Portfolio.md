@@ -223,6 +223,10 @@ or
 
 Business processes needed for the success of your software development project (e.g., product release, market release, financial assurance).
 
+I have made a business process model that shows the flow of our group project application:
+![BPMN Groepsproject](https://user-images.githubusercontent.com/57895305/212052203-1a2e0c95-b8ef-472a-b6a0-7a4f58353e0e.png)
+
+
 ## 8. Professional
    **Learning outcome:**
 
