@@ -138,7 +138,7 @@ In terms of ethical aspects, software development raises many ethical questions,
 
 In summary, recognising and taking into account cultural differences between project stakeholders, and considering ethical aspects in software development is crucial for the success of a project and to ensure that the software aligns with ethical principles.
 
-Reflection:
+#### Reflection:
 All my group project members were native dutch, this also includes the PO's and even the teacher of GP. 
 In terms of cultural differences within the group we had people from different provinces, but I felt that we didn't have difficulties getting along with each other.
 The members in my group were very self critical, hardworking and clear in communication. From previous project I didn't experience this level of reflection/critical feedback, but I learned through the sprints that this was out of best interest for the group and individual. It helped us improve continuously with each sprint.
