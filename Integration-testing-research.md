@@ -9,7 +9,7 @@ system functions as expected.
 
 (Integration testing occurs after unit tests and before system tests.)
 
-## What are the benefits of using integration testing?
+## What are the benefits of using integration testing in my project?
 #### Library strategy of Dot-Framework
 
 There are several reasons why defects may still occur even after testing individual modules. For example:
