@@ -9,7 +9,7 @@ system functions as expected.
 
 (Integration testing occurs after unit tests and before system tests.)
 
-## Why use integration testing?
+## What are the benefits of using integration testing?
 #### Library strategy of Dot-Framework
 
 There are several reasons why defects may still occur even after testing individual modules. For example:
@@ -159,7 +159,7 @@ microservices:
    issues and track progress.
 
 ## How can I apply integration testing on my own project with a microservice architecture?
-#### Lab strategy of Dot-Framework
+#### Workshop strategy of Dot-Framework
 
 My project uses a microservice design. To ensure that these services do what they are intended to do I will use integration
 testing on them. The approach of testing that I'm going to use is API Testing, this mean I will test the services on receiving and responding correctly to requests.
