@@ -1,4 +1,4 @@
-#This file contains the Architectural and Technical choices for the Chessworkz project.
+# This file contains the Architectural and Technical choices for the Chessworkz project.
 
 It includes the following topics:
 
@@ -6,7 +6,10 @@ It includes the following topics:
   - Front-end framework
   - Back-end 
   - Microservices
-  - Sprint boot
+  - Spring boot
+  - Docker
+  - Cypress
+  - Azure
  
 - Technical
 ## Architectural
