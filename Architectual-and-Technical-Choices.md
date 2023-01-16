@@ -23,6 +23,7 @@ In the previous semesters I've used C# as the main language. This semester we ha
 To creating something that is called a distributed system, we need to build multiple small systems that have their own responsibility (that can run separately from each-other). The microservice architecture holds that philosophy "Do one thing and do it well". In other words builds small, independent and self-contained services that are ready to go.
 
 ### Spring boot 
+"Spring Boot helps developers build applications with ease and with far less toil than other competing paradigms. Embedded web servers, auto-configuration, and “fat jars” help you get started quickly, and innovations like LiveReload in Spring DevTools mean developers can iterate faster than ever before."
 Spring boot is a framework in java that provides developers a auto configurable production-grade spring application that you can "just run".  
 
 ### Docker
