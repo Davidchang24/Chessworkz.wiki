@@ -40,7 +40,8 @@ I used Github Actions (see CI/CD) combined with automated testing and code analy
 Example of an integration test in one of my services
 ![img_7.png](Images/img_7.png)
 **Static code analysis:**
-![](../../../../var/folders/0h/35bz5p292j37js8tkrcfp09m0000gn/T/TemporaryItems/NSIRD_screencaptureui_numfc0/Screenshot 2022-12-22 at 13.25.51.png)
+![image](https://user-images.githubusercontent.com/57895305/212640206-6482b398-15e4-4407-9634-951b0abf4047.png)
+
 
 I've also added front-end testing with Cypress. Cypress is a fast, easy and reliable testing tool for anything that runs in a browser.
 The way the code is written in a sort of story, which is easy to understand.
