@@ -261,4 +261,6 @@ We used stand-ups every morning when we worked on the project. So that we could 
 
 ### Research:
 I've written two researches to compliment my individual project. 
-Please see researches.
+Please see researches:
+[Integration Testing research](https://github.com/Davidchang24/Chessworkz/wiki/Integration-testing-research)
+[SQLi Research](https://github.com/Davidchang24/Chessworkz/wiki/SQLi-Research)
