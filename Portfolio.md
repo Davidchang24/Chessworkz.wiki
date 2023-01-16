@@ -16,6 +16,9 @@ For my project I have designed and build a full stack application with the follo
 1. React
 2. Java Spring-Boot
 3. Micro-Services
+4. Cypress
+5. Azure
+6. Docker
 
 For more explanation please go to this **wiki-page:**
 https://github.com/Davidchang24/Chessworkz/wiki/Architectual-and-Technical-Choices
@@ -28,14 +31,24 @@ You use software tooling and methodology that continuously monitors and improve 
 **Clarification:**
 
 Tooling and methodology: Carry out, monitor and report on unit integration, regression and system tests, with attention for security and performance aspects, as well as applying static code analysis and code reviews.
+
 For my project I have automated the tests with the help of Github actions. I've also implemented static code analysis with Sonarcloud.
 
+I used Github Actions (see CI/CD) combined with automated testing and code analysis to continuously improve and monitor the quality of my code. I've also used code review to check each pull request before allow it through.
 **Automated tests:**
 <img width="1273" alt="Screenshot 2022-11-21 at 12 55 58" src="https://user-images.githubusercontent.com/57895305/203046521-1a2f473d-25b2-4cb0-86bc-43fa5d870df7.png">
 Example of an integration test in one of my services
 ![img_7.png](Images/img_7.png)
 **Static code analysis:**
 ![](../../../../var/folders/0h/35bz5p292j37js8tkrcfp09m0000gn/T/TemporaryItems/NSIRD_screencaptureui_numfc0/Screenshot 2022-12-22 at 13.25.51.png)
+
+I've also added front-end testing with Cypress. Cypress is a fast, easy and reliable testing tool for anything that runs in a browser.
+The way the code is written in a sort of story, which is easy to understand.
+
+ 
+<img width="1450" alt="Screenshot 2023-01-16 at 10 04 32" src="https://user-images.githubusercontent.com/57895305/212639056-87fe477e-3b23-4cd7-82b0-62d674218208.png">
+
+
 ## 3. Agile Method
 **Learning outcome**
 
@@ -240,3 +253,11 @@ You develop software as a team effort according to a prescribed software methodo
 
 You actively ask and apply feedback from stakeholders and advise them on the most optimal technical and design (architectural) solutions.
 You choose and substantiate solutions for a given problem.
+
+During the group project we worked with a team of 6 people. At the start of the semester we agreed upon terms that would allow us to work in a professional environment. We had rules that were clearly stated such as time that you should be available, actions when you don't show up during work days, etc.
+
+We used stand-ups every morning when we worked on the project. So that we could track the progression of the team and each individual.
+
+### Research:
+I've written two researches to compliment my individual project. 
+Please see researches.
