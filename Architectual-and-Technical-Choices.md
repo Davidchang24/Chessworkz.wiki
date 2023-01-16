@@ -1,4 +1,4 @@
-# This file contains the Architectural and Technical choices for the Chessworkz project.
+### This file contains the Architectural and Technical choices for the Chessworkz project.
 
 It includes the following topics:
 
@@ -24,3 +24,12 @@ To creating something that is called a distributed system, we need to build mult
 
 ### Spring boot 
 Spring boot is a framework in java that provides developers a auto configurable production-grade spring application that you can "just run".  
+
+### Docker
+To provide the CD part in my project I've chosen to use Docker. Docker provides fast deployment and ease of creating new instances. It allows me to ship everything that I need to run my application with in a container. 
+
+### Azure
+Azure is my choice for the deployment part of my project. Our school provides credits for azure, which makes it basically free. 
+Azure also allows me to use docker containers to deploy my applications.
+Other platforms that I've looked at are for example Heroku. 
+Heroku provides easy and fast deployment with their Dyno's, but sadly the free tier expired in 2022.
